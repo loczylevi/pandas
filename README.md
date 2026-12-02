@@ -17,7 +17,8 @@ autok = {
 
 
 
-df = pd.DataFrame(autok)
+df = pd.DataFrame(autok)   # python excel szerü több dimenziós táblázatot listát állit elő
+
 print("\n[egész tábla]")
 print(df)
 print("\n[CSAK A MÁRKA]")
